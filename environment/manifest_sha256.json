@@ -1,0 +1,98 @@
+{
+  "code/01_download_full_data.py": {
+    "bytes": 29210,
+    "sha256": "8d90716f5c63e6cdd9393f02ba904bcbb093034f1be652bc227ae5909c039c20"
+  },
+  "code/02_analyze_ilc_cohorts.py": {
+    "bytes": 109641,
+    "sha256": "f53b0abd7f93ec8d66475aad77b788d34a04952a6ed78a17ee40bd6b16b0ca7e"
+  },
+  "code/02b_r_survival_competing_risk.R": {
+    "bytes": 31779,
+    "sha256": "12aea417ecb226773bae3bde6040e097f6e56988b2629c0db20935df6897647a"
+  },
+  "code/03_sensitivity_and_reconciliation.py": {
+    "bytes": 52776,
+    "sha256": "9c8233354059e09f0d38bc2c6cf44c9faeb8ae83e696526cda0d4f67bf96c6b8"
+  },
+  "code/04_make_figures.py": {
+    "bytes": 63148,
+    "sha256": "2406048ec324767fd0f47ddd6409b430eaca874c421e462bdef09c56d64d7bd6"
+  },
+  "code/tnr_nogrid_mpl.py": {
+    "bytes": 2109,
+    "sha256": "f793e6a81c4f96b9caf95abe894611d5ed47619a53161271663689e6f0b0cca2"
+  },
+  "results/master_results.json": {
+    "bytes": 1001222,
+    "sha256": "f8f00615283d8e20a6db1007e2c7ba0a7b1a82cd91889e96a1d0b3e52ab954d4"
+  },
+  "results/r_early_finegray_summary.csv": {
+    "bytes": 576,
+    "sha256": "55f56fbfcbc9e73805c26d114bc3a3ba7f73319f2bdccb95b4c7542e160983d4"
+  },
+  "results/r_metabric_cif_curve.csv": {
+    "bytes": 11360,
+    "sha256": "aeef6b10c7f2d78991770130611bf9401cca226f5f99a51afb7bcc3f33479e65"
+  },
+  "results/r_metabric_cif_dss_est.csv": {
+    "bytes": 544,
+    "sha256": "bff569c3d0f4ae75e96a237830647c091b488f870732e96f5ebe7014410db3f6"
+  },
+  "results/r_metabric_cif_dss_var.csv": {
+    "bytes": 596,
+    "sha256": "51453f9940ba3992fbcc8c5bc0cdb85c8b63b87a5852c8f476b9b4aa3a02e8b1"
+  },
+  "results/r_msk_et_tmerge_audit.csv": {
+    "bytes": 105,
+    "sha256": "7b892472216c791b39fea30876a380d6abb55907096d8eb5698b6694f9268818"
+  },
+  "results/r_msk_organ_cif_curves.csv": {
+    "bytes": 42517,
+    "sha256": "29134b17817826426d806550d6d5af1f9ce8f6a7efda6a0efddaddf27a4fd312"
+  },
+  "results/r_msk_organotropism_lt.csv": {
+    "bytes": 4773,
+    "sha256": "1d3d36fe06ec67294395170868fa6e8de6e0a850ce0ae72559c6d81a58a11ffc"
+  },
+  "results/r_msk_os_et_summary.csv": {
+    "bytes": 862,
+    "sha256": "fa3a2ffa935287482b7d7938805c5561375801f790b5057aea34421ccffcbc27"
+  },
+  "results/r_piecewise_cox_results.csv": {
+    "bytes": 10692,
+    "sha256": "fae6b94cb24722671ad8c967e242e5d6ac500c867371037a27b029d444279499"
+  },
+  "results/r_scanb_cif_curve.csv": {
+    "bytes": 10399,
+    "sha256": "b316d1061704f05e32f07d33ea423b5b76b1b187a068f01aef4328280da2aa23"
+  },
+  "results/r_scanb_cif_drfi_est.csv": {
+    "bytes": 793,
+    "sha256": "c35ec9887369baf6b9877249675d7c0d0ab5b01c14e7a898a840baeb55829a9b"
+  },
+  "results/r_scanb_cif_drfi_var.csv": {
+    "bytes": 857,
+    "sha256": "d65b30d2bc5e3a8c9720b1c98a892241b10e8d4fea5909efc06fc0d846bbc12d"
+  },
+  "results/r_tv_spline_curves.csv": {
+    "bytes": 26481,
+    "sha256": "d4e09a6f717fdc574632123db8cfd2bcd5951a378efe8a8c2fc78cc83f090676"
+  },
+  "results/r_tv_spline_summary.csv": {
+    "bytes": 1125,
+    "sha256": "4393175a915a2b6fd528800d3a772d883a26b112067573bb2cfc8cad1359ed49"
+  },
+  "results/sensitivity_reconciliation.json": {
+    "bytes": 39880,
+    "sha256": "744c9425ab14e15dbf0c28299c99576ac66f2876ffd5122c3a26cbb677c9fb44"
+  },
+  "results/table_genomics_meta_analysis.csv": {
+    "bytes": 2020,
+    "sha256": "022f1448bb4b7e2589090f84de0f8185a5cff684eb4fbc3fc0b44efcb7e7f6b2"
+  },
+  "results/table_organotropism_msk_lt.csv": {
+    "bytes": 4673,
+    "sha256": "b2dfc3799cc13c1e25c4470a5b89c9647dea725e8d11ae09fed4ac2faed23d83"
+  }
+}
